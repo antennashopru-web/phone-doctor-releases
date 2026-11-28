@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "notes": "Полный тест железа по шагам: экран, звук, микрофон, камеры, кнопки, датчики, зарядка, отпечаток, связь. Проверка телефона перед покупкой с оценкой и отчётом.",
+  "versionCode": 16,
+  "versionName": "2.5",
+  "notes": "Скорость интернета, сигнал и безопасность Wi-Fi. Тест зарядки и кабеля, история батареи, советы по экономии заряда.",
   "minVersionCode": 0,
-  "sha256": "67e2efac18e1d65c7b28a7fcdc7898f4a1a445ebd112086aae20ef542ef6c653",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.4.apk"
+  "sha256": "5fd855a7e2c7216ff49c019f6371ce4b8b9887bdc7f2974234b29e7113ec880d",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.5.apk"
 }
