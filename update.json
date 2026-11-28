@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "notes": "Новый дизайн: главный экран с плитками, у каждого раздела своя страница (аккумулятор, процессор, память, вирусы, слежка, реклама и другие). Ручные тесты на отдельной странице.",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "notes": "Анимация: ракета летает по кругу во время проверки и разгоняется, плитки появляются плавно. Новая кнопка «Ускорить телефон» со взлётом ракеты: останавливает лишнее в фоне и освобождает память.",
   "minVersionCode": 0,
-  "sha256": "0725e792fd8b3a29fbc94681a92583d0f127ca2cd3a317baa3879f308de9ff54",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-1.8.apk"
+  "sha256": "530c31878e17db70b81670e044e2ae8407d5731b7c4123ca403b5330c2ffd361",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-1.9.apk"
 }
