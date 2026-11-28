@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "notes": "Кнопка «Отключить рекламу»: для всего телефона (блокировщик через Частный DNS) и для отдельного приложения. В списке «Кто показал рекламу?» больше нет системных и доверенных приложений.",
+  "versionCode": 14,
+  "versionName": "2.3",
+  "notes": "Блокировка нежелательных звонков: чёрный список, скрытые и иностранные номера, все, кого нет в контактах. Кнопка «Отключить рекламу» на главном экране.",
   "minVersionCode": 0,
-  "sha256": "6f1077b7f92fba85b6503461a456385a05072c0f25a1492c38e0641193b2e380",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.2.apk"
+  "sha256": "a72416c7c59b44407ea3610350968b47ef69bc010ca623dd95a921b3f0aa405c",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.3.apk"
 }
