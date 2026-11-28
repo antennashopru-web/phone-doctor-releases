@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "notes": "Новый раздел «Что тормозит телефон»: кто работает в фоне часами, кто тратит интернет в фоне, неиспользуемые и самые большие приложения, автозапуск и приложения без ограничений батареи.",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "notes": "Очистка памяти: копии фото и видео, большие видео, удаление в один тап. Ежедневная автопроверка: уведомление, только если появилась новая угроза.",
   "minVersionCode": 0,
-  "sha256": "597125f6953515261443673d9fac5916b4424a85d4cdc73aea5a2e3557e7f009",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-1.6.apk"
+  "sha256": "03d5de22c026edb568cedf9c33fca6e2112a7e4ae7a4ec9d5441391ab3db8edc",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-1.7.apk"
 }
