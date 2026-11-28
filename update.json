@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "2.12",
-  "notes": "Честные подписи: «Опасные приложения» вместо «Вирусы», точность оценки батареи, результат ускорения. История батареи и новые доступы записываются каждый день сами.",
+  "versionCode": 24,
+  "versionName": "3.0",
+  "notes": "Версия 3.0: главный экран из четырёх разделов (Проверка, Защита, Очистка и ускорение, Сервис и ремонт). Убраны повторы и «Ручные тесты», тест экрана теперь на странице «Экран и сеть». Убраны «Ссылки в SMS» и разрешение на SMS. Программа больше не предлагает себя как браузер.",
   "minVersionCode": 0,
-  "sha256": "0311276f2f856f65d324e7c39272d03084617c131652133bdef501829378a6a3",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.12.apk"
+  "sha256": "dca0487d3de192def757c7a99789bd98a60e2593a9ef5d79956e1675c7f808b8",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.0.apk"
 }
