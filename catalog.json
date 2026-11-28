@@ -1,0 +1,212 @@
+{
+  "sample": true,
+  "service": {
+    "name": "Название сервиса",
+    "phone": "+70000000000",
+    "whatsapp": "",
+    "telegram": "",
+    "address": "Адрес",
+    "hours": "Ежедневно 10:00–20:00"
+  },
+  "promos": [],
+  "repairs": [
+    {
+      "id": "screen",
+      "title": "Ремонт экрана",
+      "symptoms": "Разбит экран, полосы, пятна, не работает сенсор, нет изображения.",
+      "priceFrom": null,
+      "duration": "от 1 часа",
+      "products": [
+        {
+          "name": "Дисплей в сборе, оригинал",
+          "price": null,
+          "inStock": true,
+          "models": []
+        },
+        {
+          "name": "Дисплей в сборе, копия OLED",
+          "price": null,
+          "inStock": true,
+          "models": []
+        },
+        {
+          "name": "Дисплей в сборе, копия Incell (бюджетный)",
+          "price": null,
+          "inStock": true,
+          "models": []
+        },
+        {
+          "name": "Защитное стекло",
+          "price": null,
+          "inStock": true,
+          "models": []
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "title": "Замена аккумулятора",
+      "symptoms": "Быстро разряжается, выключается на 20–30 %, вздулся, долго заряжается.",
+      "priceFrom": null,
+      "duration": "30–60 минут",
+      "products": [
+        {
+          "name": "Аккумулятор, оригинал",
+          "price": null,
+          "inStock": true,
+          "models": []
+        },
+        {
+          "name": "Аккумулятор повышенной ёмкости",
+          "price": null,
+          "inStock": true,
+          "models": []
+        }
+      ]
+    },
+    {
+      "id": "port",
+      "title": "Ремонт гнезда зарядки",
+      "symptoms": "Не заряжается, заряжается только под углом, кабель болтается, компьютер не видит телефон.",
+      "priceFrom": null,
+      "duration": "от 30 минут",
+      "products": [
+        {
+          "name": "Чистка разъёма",
+          "price": null,
+          "inStock": true,
+          "models": []
+        },
+        {
+          "name": "Нижняя плата с разъёмом зарядки",
+          "price": null,
+          "inStock": true,
+          "models": []
+        },
+        {
+          "name": "Шлейф зарядки",
+          "price": null,
+          "inStock": true,
+          "models": []
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "title": "Ремонт камеры",
+      "symptoms": "Не фокусируется, тёмное или размытое фото, разбито стекло камеры.",
+      "priceFrom": null,
+      "duration": "от 1 часа",
+      "products": [
+        {
+          "name": "Стекло камеры",
+          "price": null,
+          "inStock": true,
+          "models": []
+        },
+        {
+          "name": "Основная камера",
+          "price": null,
+          "inStock": true,
+          "models": []
+        },
+        {
+          "name": "Фронтальная камера",
+          "price": null,
+          "inStock": true,
+          "models": []
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "title": "Динамик и микрофон",
+      "symptoms": "Тихо или хрипит динамик, собеседник не слышит, не работает громкая связь.",
+      "priceFrom": null,
+      "duration": "от 30 минут",
+      "products": [
+        {
+          "name": "Разговорный динамик",
+          "price": null,
+          "inStock": true,
+          "models": []
+        },
+        {
+          "name": "Полифонический динамик",
+          "price": null,
+          "inStock": true,
+          "models": []
+        },
+        {
+          "name": "Микрофон",
+          "price": null,
+          "inStock": true,
+          "models": []
+        }
+      ]
+    },
+    {
+      "id": "buttons",
+      "title": "Кнопки и корпус",
+      "symptoms": "Не работает кнопка питания или громкости, разбита задняя крышка.",
+      "priceFrom": null,
+      "duration": "от 1 часа",
+      "products": [
+        {
+          "name": "Шлейф кнопок",
+          "price": null,
+          "inStock": true,
+          "models": []
+        },
+        {
+          "name": "Задняя крышка",
+          "price": null,
+          "inStock": true,
+          "models": []
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "title": "После воды",
+      "symptoms": "Телефон упал в воду, не включается, пятна под экраном. Не заряжайте его до осмотра!",
+      "priceFrom": null,
+      "duration": "1–3 дня",
+      "products": [
+        {
+          "name": "Ультразвуковая чистка платы",
+          "price": null,
+          "inStock": true,
+          "models": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Прошивка и настройка",
+      "symptoms": "Тормозит, перезагружается, вирусы, забыт пароль Google, нужен перенос данных.",
+      "priceFrom": null,
+      "duration": "от 1 часа",
+      "products": [
+        {
+          "name": "Прошивка / сброс",
+          "price": null,
+          "inStock": true,
+          "models": []
+        },
+        {
+          "name": "Удаление вирусов",
+          "price": null,
+          "inStock": true,
+          "models": []
+        },
+        {
+          "name": "Перенос данных",
+          "price": null,
+          "inStock": true,
+          "models": []
+        }
+      ]
+    }
+  ]
+}
