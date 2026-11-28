@@ -1,0 +1,8 @@
+{
+  "versionCode": 4,
+  "versionName": "1.3",
+  "notes": "Автообновление: приложение само проверяет и ставит новые версии. Новый дизайн «Тёмный неон».",
+  "minVersionCode": 0,
+  "sha256": "b487743b2133ab89ae80f8f3a26abae16d81530c38b7c83ba743a30c1f652cf7",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-1.3.apk"
+}
