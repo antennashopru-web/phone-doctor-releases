@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "Новый раздел «Слежка и шпионские программы»: поиск известных программ-шпионов (база Echap), клавиатуры и VPN не из магазина, кому разрешены микрофон, камера, геолокация, SMS, и кнопка журнала камеры и микрофона.",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "Новый раздел «Что тормозит телефон»: кто работает в фоне часами, кто тратит интернет в фоне, неиспользуемые и самые большие приложения, автозапуск и приложения без ограничений батареи.",
   "minVersionCode": 0,
-  "sha256": "01ab938eae5764689d74d69dfea37a124327a89e0f9996fde57269612a840932",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-1.5.apk"
+  "sha256": "597125f6953515261443673d9fac5916b4424a85d4cdc73aea5a2e3557e7f009",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-1.6.apk"
 }
