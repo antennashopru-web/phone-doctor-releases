@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "notes": "Новый светлый дизайн: белые карточки, синие кнопки, плитки разделов по три в ряд, ракета в синем круге.",
+  "versionCode": 13,
+  "versionName": "2.2",
+  "notes": "Кнопка «Отключить рекламу»: для всего телефона (блокировщик через Частный DNS) и для отдельного приложения. В списке «Кто показал рекламу?» больше нет системных и доверенных приложений.",
   "minVersionCode": 0,
-  "sha256": "e17fc52d2d1fc12458f311dff14ade1754a6e3b3499f71bfce4f4fc717f7ab13",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.1.apk"
+  "sha256": "6f1077b7f92fba85b6503461a456385a05072c0f25a1492c38e0641193b2e380",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.2.apk"
 }
