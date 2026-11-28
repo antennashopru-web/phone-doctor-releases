@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "notes": "Анимация: ракета летает по кругу во время проверки и разгоняется, плитки появляются плавно. Новая кнопка «Ускорить телефон» со взлётом ракеты: останавливает лишнее в фоне и освобождает память.",
+  "versionCode": 11,
+  "versionName": "2.0",
+  "notes": "Новое название «ARGEDA Док» и новый логотип: у приложения появилась своя иконка.",
   "minVersionCode": 0,
-  "sha256": "530c31878e17db70b81670e044e2ae8407d5731b7c4123ca403b5330c2ffd361",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-1.9.apk"
+  "sha256": "32d149afd81e70fa9cdcc324876cce41926ab153d49732b7b08312b49ec44e38",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.0.apk"
 }
