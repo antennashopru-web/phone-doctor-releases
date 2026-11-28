@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "notes": "История проверок и ремонтов, заявка на ремонт с отчётом, каталог и акции без новой версии, кнопка «Ускорить» на рабочем столе и в шторке.",
+  "versionCode": 20,
+  "versionName": "2.9",
+  "notes": "Исправления после проверки всех кнопок. Подготовка к новым иконкам.",
   "minVersionCode": 0,
-  "sha256": "eedb066d087e2d8dde4f1e8f768399a1a3288bd42bd858d2f3d4e17179401ddb",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.8.apk"
+  "sha256": "297fabfa28e7406a4a86a16a56e5f6e37192aa12fce2afb2cd44a3ac92cf49b9",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.9.apk"
 }
