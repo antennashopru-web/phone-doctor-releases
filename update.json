@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "2.11",
-  "notes": "Проверка ссылок реже ошибается на настоящих сайтах Google и Яндекса. Очистка Viber стала точнее.",
+  "versionCode": 23,
+  "versionName": "2.12",
+  "notes": "Честные подписи: «Опасные приложения» вместо «Вирусы», точность оценки батареи, результат ускорения. История батареи и новые доступы записываются каждый день сами.",
   "minVersionCode": 0,
-  "sha256": "5cb73efa51405feff17c2be898557e16415669214933d31035ba5fb97abb11fa",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.11.apk"
+  "sha256": "0311276f2f856f65d324e7c39272d03084617c131652133bdef501829378a6a3",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.12.apk"
 }
