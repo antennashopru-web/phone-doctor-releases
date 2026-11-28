@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "notes": "Новое название «ARGEDA Док» и новый логотип: у приложения появилась своя иконка.",
+  "versionCode": 12,
+  "versionName": "2.1",
+  "notes": "Новый светлый дизайн: белые карточки, синие кнопки, плитки разделов по три в ряд, ракета в синем круге.",
   "minVersionCode": 0,
-  "sha256": "32d149afd81e70fa9cdcc324876cce41926ab153d49732b7b08312b49ec44e38",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.0.apk"
+  "sha256": "e17fc52d2d1fc12458f311dff14ade1754a6e3b3499f71bfce4f4fc717f7ab13",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.1.apk"
 }
