@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "notes": "Раздел «Защита»: проверка ссылок и QR-кодов, пароль в утечках, замок на приложения, предупреждения о ссылках в SMS, новые доступы приложений.",
+  "versionCode": 18,
+  "versionName": "2.7",
+  "notes": "Файлы и мессенджеры: старые фото и видео WhatsApp, Telegram и Viber, установочные файлы, самые большие папки и файлы.",
   "minVersionCode": 0,
-  "sha256": "d93dc18e68a1ad876b9b8055f38579a5f2bfa4e5002aba8613b89a785fa14e14",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.6.apk"
+  "sha256": "8caed36438eed9196e46dad15012333765a30b29b13ea4c241cb5b990139252d",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.7.apk"
 }
