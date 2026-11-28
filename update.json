@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "notes": "Очистка памяти: копии фото и видео, большие видео, удаление в один тап. Ежедневная автопроверка: уведомление, только если появилась новая угроза.",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "notes": "Новый дизайн: главный экран с плитками, у каждого раздела своя страница (аккумулятор, процессор, память, вирусы, слежка, реклама и другие). Ручные тесты на отдельной странице.",
   "minVersionCode": 0,
-  "sha256": "03d5de22c026edb568cedf9c33fca6e2112a7e4ae7a4ec9d5441391ab3db8edc",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-1.7.apk"
+  "sha256": "0725e792fd8b3a29fbc94681a92583d0f127ca2cd3a317baa3879f308de9ff54",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-1.8.apk"
 }
