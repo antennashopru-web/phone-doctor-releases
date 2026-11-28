@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "Новое: раздел «Реклама и уведомления», кнопка «Выскочила реклама? Найти виновника», удаление приложений в одно нажатие. Исправлены кнопки по итогам аудита.",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "Новый раздел «Слежка и шпионские программы»: поиск известных программ-шпионов (база Echap), клавиатуры и VPN не из магазина, кому разрешены микрофон, камера, геолокация, SMS, и кнопка журнала камеры и микрофона.",
   "minVersionCode": 0,
-  "sha256": "13543eefc31d7edf748c22336919e0c698afb5c5df76bd60e1ed2d8a0732d146",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-1.4.apk"
+  "sha256": "01ab938eae5764689d74d69dfea37a124327a89e0f9996fde57269612a840932",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-1.5.apk"
 }
