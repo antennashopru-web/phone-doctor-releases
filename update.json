@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "2.10",
-  "notes": "Новые объёмные иконки на главном экране и в разделах. Вернулась плитка «Ручные тесты».",
+  "versionCode": 22,
+  "versionName": "2.11",
+  "notes": "Проверка ссылок реже ошибается на настоящих сайтах Google и Яндекса. Очистка Viber стала точнее.",
   "minVersionCode": 0,
-  "sha256": "978a884b5e3f0ff0ceb3d50bd4e9bd3766d5b028b6c41fd37871a826f6e57fdb",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.10.apk"
+  "sha256": "5cb73efa51405feff17c2be898557e16415669214933d31035ba5fb97abb11fa",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.11.apk"
 }
