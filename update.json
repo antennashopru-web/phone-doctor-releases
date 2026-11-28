@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "notes": "Блокировка нежелательных звонков: чёрный список, скрытые и иностранные номера, все, кого нет в контактах. Кнопка «Отключить рекламу» на главном экране.",
+  "versionCode": 15,
+  "versionName": "2.4",
+  "notes": "Полный тест железа по шагам: экран, звук, микрофон, камеры, кнопки, датчики, зарядка, отпечаток, связь. Проверка телефона перед покупкой с оценкой и отчётом.",
   "minVersionCode": 0,
-  "sha256": "a72416c7c59b44407ea3610350968b47ef69bc010ca623dd95a921b3f0aa405c",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.3.apk"
+  "sha256": "67e2efac18e1d65c7b28a7fcdc7898f4a1a445ebd112086aae20ef542ef6c653",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-2.4.apk"
 }
