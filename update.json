@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "4.3",
-  "notes": "Новый логотип ARGEDA: значок приложения и знак AG внутри приложения.",
+  "versionCode": 38,
+  "versionName": "4.4",
+  "notes": "Новая 3D-модель телефона в «Ремонте»: вращение во все стороны, разборка ползунком, трещины и подсветка поломки. Значок с ключом и отвёрткой.",
   "minVersionCode": 0,
-  "sha256": "aaf3a238b22ec7dc868d8e2251f3b0876946b940d3e371569831ec3323465042",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.3.apk"
+  "sha256": "dad08bc616f052cc331e34c3ff0161f3789d42ed385f4fcc4535609c07f17109",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.4.apk"
 }
