@@ -1,12 +1,12 @@
 {
   "sample": true,
   "service": {
-    "name": "Название сервиса",
-    "phone": "+70000000000",
-    "whatsapp": "",
-    "telegram": "",
-    "address": "Адрес",
-    "hours": "Ежедневно 10:00–20:00"
+    "name": "ARGEDA Сервис",
+    "phone": "+79939000077",
+    "whatsapp": "79939000077",
+    "telegram": "+79939000077",
+    "address": "",
+    "hours": ""
   },
   "promos": [],
   "repairs": [
