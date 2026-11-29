@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "4.2",
-  "notes": "Новые телефоны в магазине. Разборная объёмная модель телефона в разделе «Ремонт»: нажмите на деталь и узнайте цену.",
+  "versionCode": 37,
+  "versionName": "4.3",
+  "notes": "Новый логотип ARGEDA: значок приложения и знак AG внутри приложения.",
   "minVersionCode": 0,
-  "sha256": "54124898895c9f54646c9e7db5e07b14dc71aad30301ded997576307b80ccda2",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.2.apk"
+  "sha256": "aaf3a238b22ec7dc868d8e2251f3b0876946b940d3e371569831ec3323465042",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.3.apk"
 }
