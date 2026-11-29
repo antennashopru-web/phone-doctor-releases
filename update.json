@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "3.5",
-  "notes": "Личный кабинет готов к входу по SMS: когда сервис подключит свой сервер, бонусы и заказы будут храниться там и не пропадут при смене телефона.",
+  "versionCode": 30,
+  "versionName": "3.6",
+  "notes": "Новый главный экран: ремонт телефона и запчасти с ценами на первом месте, запись на ремонт одной кнопкой. Бесплатная диагностика теперь ниже.",
   "minVersionCode": 0,
-  "sha256": "b4fb031a9a5c02751bfb400b71631aaf7fbb24ffbaf8967b0d70c3f747a3efef",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.5.apk"
+  "sha256": "74d8056f4845c2b683818ba7a9fccc88855235964f843d001e35655962d2e941",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.6.apk"
 }
