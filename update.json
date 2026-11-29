@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "4.0",
-  "notes": "Новое: фото поломки в заявке, выкуп телефона, «Приведи друга», отзыв о сервисе, напоминания о гарантии и проверке, тёмная тема (Кабинет, Оформление).",
+  "versionCode": 35,
+  "versionName": "4.1",
+  "notes": "В кабинете появились ремонты с номером и статусом, чат с мастером и экран трансляции ремонта. Они заработают после запуска сервера сервиса.",
   "minVersionCode": 0,
-  "sha256": "9e5b1f52876662b1727e6ed9638da598aae4edfe075106bd1aeede6af8b3c6fb",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.0.apk"
+  "sha256": "04b69a66e9ee405791d7254a1d3c1d9fc0ce02d239accc4fb2a0a23dc41e5985",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.1.apk"
 }
