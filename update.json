@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "3.6",
-  "notes": "Новый главный экран: ремонт телефона и запчасти с ценами на первом месте, запись на ремонт одной кнопкой. Бесплатная диагностика теперь ниже.",
+  "versionCode": 31,
+  "versionName": "3.7",
+  "notes": "Новое имя: ARGEDA Сервис. Внизу появилась панель с вкладками: Главная, Магазин, Ремонт, Проверка, Кабинет. Диагностика переехала на отдельную вкладку «Проверка», главная посвящена ремонту и запчастям.",
   "minVersionCode": 0,
-  "sha256": "74d8056f4845c2b683818ba7a9fccc88855235964f843d001e35655962d2e941",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.6.apk"
+  "sha256": "0c27d0673bbe6c85d55047e05cde774e7926e800db89a15b1b906582ab4e2bd7",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.7.apk"
 }
