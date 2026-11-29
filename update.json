@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "3.4",
-  "notes": "Ремонт и запчасти теперь на главном экране: цены на экран, аккумулятор и стекло для вашего телефона. Новый личный кабинет: номер клиента, бонусы, заказы и история ремонтов.",
+  "versionCode": 29,
+  "versionName": "3.5",
+  "notes": "Личный кабинет готов к входу по SMS: когда сервис подключит свой сервер, бонусы и заказы будут храниться там и не пропадут при смене телефона.",
   "minVersionCode": 0,
-  "sha256": "f93774b211f6cdd68746ab253f67fc58d18f12fe09be5885a3dc99d6bd85cc4e",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.4.apk"
+  "sha256": "b4fb031a9a5c02751bfb400b71631aaf7fbb24ffbaf8967b0d70c3f747a3efef",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.5.apk"
 }
