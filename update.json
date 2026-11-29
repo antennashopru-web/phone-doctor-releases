@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "3.3",
-  "notes": "Магазин запчастей для Android-телефонов: варианты детали (оригинал, копия, аналог), цена установки, корзина и заказ в сервис. Аудит графики: текст нигде не обрезается и не налезает на картинки, кнопки в карточках переносятся на новую строку, главный экран помещается целиком.",
+  "versionCode": 28,
+  "versionName": "3.4",
+  "notes": "Ремонт и запчасти теперь на главном экране: цены на экран, аккумулятор и стекло для вашего телефона. Новый личный кабинет: номер клиента, бонусы, заказы и история ремонтов.",
   "minVersionCode": 0,
-  "sha256": "49b5c90e4c53937a5aed134d9e61939f8478edf53b4b39a63a7fc8a6df5f1293",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.3.apk"
+  "sha256": "f93774b211f6cdd68746ab253f67fc58d18f12fe09be5885a3dc99d6bd85cc4e",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.4.apk"
 }
