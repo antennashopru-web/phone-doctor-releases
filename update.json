@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "3.2",
-  "notes": "Версия 3.2: у найденных проблем появились кнопки, которые сразу открывают нужное место: обновление системы, блокировку экрана, параметры разработчика, настройки Wi-Fi, очистку, ускорение и другие. Нажимать можно и на саму карточку.",
+  "versionCode": 27,
+  "versionName": "3.3",
+  "notes": "Магазин запчастей для Android-телефонов: варианты детали (оригинал, копия, аналог), цена установки, корзина и заказ в сервис. Аудит графики: текст нигде не обрезается и не налезает на картинки, кнопки в карточках переносятся на новую строку, главный экран помещается целиком.",
   "minVersionCode": 0,
-  "sha256": "eb01c601ba0e4d4104e9ff42c1cf801115036ad2a5f7fdf8e9549c7a0eac59e5",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.2.apk"
+  "sha256": "49b5c90e4c53937a5aed134d9e61939f8478edf53b4b39a63a7fc8a6df5f1293",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.3.apk"
 }
