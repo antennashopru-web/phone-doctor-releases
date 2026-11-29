@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "3.9",
-  "notes": "Телефон сервиса подключён: звонок, WhatsApp и Telegram. Проверка теперь советует, что починить, и показывает цену. В ремонте появился расчёт цены по вариантам детали и запись на удобное время. В магазине добавлены чехлы и зарядки. В истории ремонтов видно, до какого числа гарантия.",
+  "versionCode": 34,
+  "versionName": "4.0",
+  "notes": "Новое: фото поломки в заявке, выкуп телефона, «Приведи друга», отзыв о сервисе, напоминания о гарантии и проверке, тёмная тема (Кабинет, Оформление).",
   "minVersionCode": 0,
-  "sha256": "0b3d3709fb32f389d02389104edd892907c52af3f8649bb0083a90207edc3f25",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.9.apk"
+  "sha256": "9e5b1f52876662b1727e6ed9638da598aae4edfe075106bd1aeede6af8b3c6fb",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.0.apk"
 }
