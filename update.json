@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "3.1",
-  "notes": "Версия 3.1: у найденных проблем появились кнопки, которые сразу открывают нужное место: обновление системы, блокировку экрана, настройки сети, очистку и другие. Нажимать можно и на саму карточку.",
+  "versionCode": 26,
+  "versionName": "3.2",
+  "notes": "Версия 3.2: у найденных проблем появились кнопки, которые сразу открывают нужное место: обновление системы, блокировку экрана, параметры разработчика, настройки Wi-Fi, очистку, ускорение и другие. Нажимать можно и на саму карточку.",
   "minVersionCode": 0,
-  "sha256": "1b47c92bfd920833c1dd346baad5bcb2058c5ada01e2edd4c0f330960be107e1",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.1.apk"
+  "sha256": "eb01c601ba0e4d4104e9ff42c1cf801115036ad2a5f7fdf8e9549c7a0eac59e5",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.2.apk"
 }
