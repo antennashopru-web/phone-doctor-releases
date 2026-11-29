@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "3.8",
-  "notes": "Исправлен вылет при открытии проверки экрана на Android 11 и новее. Строка «Мой телефон» в кабинете теперь открывает вкладку «Проверка».",
+  "versionCode": 33,
+  "versionName": "3.9",
+  "notes": "Телефон сервиса подключён: звонок, WhatsApp и Telegram. Проверка теперь советует, что починить, и показывает цену. В ремонте появился расчёт цены по вариантам детали и запись на удобное время. В магазине добавлены чехлы и зарядки. В истории ремонтов видно, до какого числа гарантия.",
   "minVersionCode": 0,
-  "sha256": "4e855d5ff176acbf91389047f8b58ff96634304fc913e5a7655db706bf627979",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.8.apk"
+  "sha256": "0b3d3709fb32f389d02389104edd892907c52af3f8649bb0083a90207edc3f25",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-3.9.apk"
 }
