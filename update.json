@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "4.4",
-  "notes": "Новая 3D-модель телефона в «Ремонте»: вращение во все стороны, разборка ползунком, трещины и подсветка поломки. Значок с ключом и отвёрткой.",
+  "versionCode": 39,
+  "versionName": "4.5",
+  "notes": "Новый дизайн в стиле Apple: чистый светлый и тёмный вид, шрифт как в iPhone, аккуратные списки и тонкие значки вместо мультяшных картинок. Тёмная тема включается вместе с телефоном.",
   "minVersionCode": 0,
-  "sha256": "dad08bc616f052cc331e34c3ff0161f3789d42ed385f4fcc4535609c07f17109",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.4.apk"
+  "sha256": "7ffb291ce6f642855e851340b6d01b462155434aea761c05f005a78cd9d4e7d0",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.5.apk"
 }
