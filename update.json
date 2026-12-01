@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "4.6",
-  "notes": "Ремонт теперь начинается со списка поломок и кнопки «Записаться»: выбираете, что случилось, и удобное время. Цены помечены как ориентировочные, вместо заказа по ним можно узнать точную цену у мастера. Приветственные бонусы подтверждает мастер, кабинет стал аккуратнее, исправлены мелкие ошибки.",
+  "versionCode": 43,
+  "versionName": "4.9",
+  "notes": "На главном экране теперь 3D-модель вашего телефона: она сама медленно вращается, её можно покрутить пальцем. Нажмите на сломанную деталь, и приложение покажет цену ремонта и кнопку «Починить». Внутри также 3D-модели 174 телефонов из версии 4.8.",
   "minVersionCode": 0,
-  "sha256": "c36e5fb28fd2dbed6cbaf59d729002a14f5fb4ab718cb2bc21a74603609cdaf8",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.6.apk"
+  "sha256": "367f1bd2cd7bbe9c630c5abc5d34a388cab2e5d8076662a1a6083f0aac6f261d",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.9.apk"
 }
