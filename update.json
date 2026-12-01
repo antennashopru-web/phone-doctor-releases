@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "4.7",
-  "notes": "Удобнее записаться и заказать: запись на ремонт на одном экране, кнопки «Позвонить» и «WhatsApp» на главной, цена и «В корзину» всегда внизу карточки товара. Если вашей модели нет в каталоге, приложение попросит выбрать её, а не покажет цены для другого телефона. Магазин короче, кнопки крупнее, текст контрастнее.",
+  "versionCode": 42,
+  "versionName": "4.8",
+  "notes": "3D-модели 174 телефонов: все iPhone с X до 17 Pro Max, Samsung Galaxy S, A и Z, Xiaomi, Redmi, POCO, HONOR, Huawei, realme и другие. В разделе «Ремонт» выберите свою модель: телефон покажется с её размерами, вырезом экрана и блоком камер, а цены ремонта будут для неё.",
   "minVersionCode": 0,
-  "sha256": "66c4a54e991c6fbf0d7b35b8ece0ef613711434332047fa12f55f566e930bb91",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.7.apk"
+  "sha256": "1a6543f7a2b8ec46866fd86211fcab1aa224d0a9278f5e92a66fcd1a080d95e2",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.8.apk"
 }
