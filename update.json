@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "4.5",
-  "notes": "Новый дизайн в стиле Apple: чистый светлый и тёмный вид, шрифт как в iPhone, аккуратные списки и тонкие значки вместо мультяшных картинок. Тёмная тема включается вместе с телефоном.",
+  "versionCode": 40,
+  "versionName": "4.6",
+  "notes": "Ремонт теперь начинается со списка поломок и кнопки «Записаться»: выбираете, что случилось, и удобное время. Цены помечены как ориентировочные, вместо заказа по ним можно узнать точную цену у мастера. Приветственные бонусы подтверждает мастер, кабинет стал аккуратнее, исправлены мелкие ошибки.",
   "minVersionCode": 0,
-  "sha256": "7ffb291ce6f642855e851340b6d01b462155434aea761c05f005a78cd9d4e7d0",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.5.apk"
+  "sha256": "c36e5fb28fd2dbed6cbaf59d729002a14f5fb4ab718cb2bc21a74603609cdaf8",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.6.apk"
 }
