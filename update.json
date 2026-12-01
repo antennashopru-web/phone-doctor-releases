@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "4.8",
-  "notes": "3D-модели 174 телефонов: все iPhone с X до 17 Pro Max, Samsung Galaxy S, A и Z, Xiaomi, Redmi, POCO, HONOR, Huawei, realme и другие. В разделе «Ремонт» выберите свою модель: телефон покажется с её размерами, вырезом экрана и блоком камер, а цены ремонта будут для неё.",
+  "versionCode": 43,
+  "versionName": "4.9",
+  "notes": "На главном экране теперь 3D-модель вашего телефона: она сама медленно вращается, её можно покрутить пальцем. Нажмите на сломанную деталь, и приложение покажет цену ремонта и кнопку «Починить». Внутри также 3D-модели 174 телефонов из версии 4.8.",
   "minVersionCode": 0,
-  "sha256": "1a6543f7a2b8ec46866fd86211fcab1aa224d0a9278f5e92a66fcd1a080d95e2",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.8.apk"
+  "sha256": "367f1bd2cd7bbe9c630c5abc5d34a388cab2e5d8076662a1a6083f0aac6f261d",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.9.apk"
 }
