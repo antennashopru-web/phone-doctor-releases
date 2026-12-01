@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "4.9",
-  "notes": "На главном экране теперь 3D-модель вашего телефона: она сама медленно вращается, её можно покрутить пальцем. Нажмите на сломанную деталь, и приложение покажет цену ремонта и кнопку «Починить». Внутри также 3D-модели 174 телефонов из версии 4.8.",
+  "versionCode": 44,
+  "versionName": "5.0",
+  "notes": "Главная: телефон можно разобрать и выбрать деталь. Показано, как выглядят поломки: трещина стекла, разбитая матрица, чёрный экран, полосы, задняя крышка, стекло камеры, вздутый аккумулятор.",
   "minVersionCode": 0,
-  "sha256": "367f1bd2cd7bbe9c630c5abc5d34a388cab2e5d8076662a1a6083f0aac6f261d",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-4.9.apk"
+  "sha256": "cb54ba4c94c3d36f07ff0c9ce9ada5440c16a4b8faced4df37ceb1b280a58a1c",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-5.0.apk"
 }
