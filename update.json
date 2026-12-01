@@ -1,8 +1,8 @@
 {
-  "versionCode": 44,
-  "versionName": "5.0",
-  "notes": "Главная: телефон можно разобрать и выбрать деталь. Показано, как выглядят поломки: трещина стекла, разбитая матрица, чёрный экран, полосы, задняя крышка, стекло камеры, вздутый аккумулятор.",
+  "versionCode": 45,
+  "versionName": "5.1",
+  "notes": "Можно выбрать сразу несколько деталей для ремонта (например, экран, аккумулятор и гнездо): видна цена каждой и общая сумма, запись одна на всё. Запись на ремонт тоже принимает несколько поломок.",
   "minVersionCode": 0,
-  "sha256": "cb54ba4c94c3d36f07ff0c9ce9ada5440c16a4b8faced4df37ceb1b280a58a1c",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-5.0.apk"
+  "sha256": "419fa89f9445b80e0079474f8919b87bf7d2d1498fc7e2289b774ea033443562",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/phone-doctor-releases/main/apk/PhoneDoctor-5.1.apk"
 }
